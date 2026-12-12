@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+venv/
+.venv/
+
+# Model weights
+*.pt
+*.onnx
+*.h5
+*.keras
+
+# Datasets
+datasets/
+
+# Training outputs
+runs/
+outputs/uploads/
+
+# Environment secrets
+.env
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db

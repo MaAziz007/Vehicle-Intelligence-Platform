@@ -1,0 +1,12 @@
+﻿numpy
+pandas
+opencv-python
+Pillow
+ultralytics
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+python-dotenv
+pydantic
