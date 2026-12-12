@@ -7,7 +7,7 @@ import os
 
 API_URL = os.getenv(
     "API_URL",
-    "http://127.0.0.1:8000/analyze"
+    "https://vehicle-intelligence-api-9sj9.onrender.com/analyze"
 )
 
 st.set_page_config(
