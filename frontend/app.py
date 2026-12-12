@@ -3,7 +3,12 @@ import streamlit as st
 import requests
 import json
 
-API_URL = "http://127.0.0.1:8000/analyze"
+import os
+
+API_URL = os.getenv(
+    "API_URL",
+    "http://127.0.0.1:8000/analyze"
+)
 
 st.set_page_config(
     page_title="Vehicle Intelligence Platform",
