@@ -2,7 +2,8 @@
 pandas
 opencv-python
 Pillow
-ultralytics
+onnxruntime
+onnx
 fastapi
 uvicorn
 python-multipart
